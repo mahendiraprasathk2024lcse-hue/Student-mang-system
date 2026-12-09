@@ -1,0 +1,19 @@
+# Build outputs
+backend/target/
+frontend/dist/
+
+# Dependencies
+frontend/node_modules/
+
+# Logs and temp
+*.log
+run.log
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Environment / OS
+.DS_Store
+Thumbs.db
